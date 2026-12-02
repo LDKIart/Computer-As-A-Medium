@@ -1,5 +1,5 @@
 # Week 13
-Thomas: Task 1 (SpawnEnemy) youtube.com/watch?v=ANIFTryjfzU&feature=youtu.be
+Thomas: Task 1 (SpawnEnemy) https://www.youtube.com/watch?v=ANIFTryjfzU
 
 Orfa: Task 2 (SpawnHealthPack) https://www.youtube.com/watch?v=BIuPUqxpkT8
 
